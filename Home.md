@@ -50,8 +50,15 @@ For documentation, tutorials and coursers:
 
 **[labsimdev.org](http://www.labsimdev.org)**
 
-## LSD feedback
+## Sant'Anna models
 
-For comments, suggestions and bug reports:
+Several Sant'Anna ABM models are available in a dedicated group inside the **Example Models** group in LSD Model Browser:
 
-**[Issues](https://github.com/marcov64/Lsd/issues)**
+* Island Model recode (SCED 2003)
+* Industry Model (ICC 2016, JEIC 2017)
+* Original K+S Model recode (JEDC 2010)
+* Finance-augmented K+S Model recode (JEDC 2015)
+* Finance-augmented K+S Model with variable number of firms
+* Labor- and finance-augmented K+S Model (JEDC 2017, ICC 2018, JEBO 2019)
+* Multi-country Model (simplified version) (JEDC 2019)
+ 

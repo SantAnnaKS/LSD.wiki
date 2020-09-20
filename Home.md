@@ -44,12 +44,6 @@ You may have to adjust the download directory according to your computer. When t
     g++ --version
     echo 'puts $tcl_version; exit 0' | tclsh
 
-## LSD on the web
-
-For documentation, tutorials and coursers:
-
-**[labsimdev.org](http://www.labsimdev.org)**
-
 ## Sant'Anna models
 
 Several Sant'Anna ABM models are available in a dedicated group inside the **Example Models** group in LSD Model Browser:

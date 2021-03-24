@@ -8,7 +8,7 @@ For downloading LSD:
 
 **[LSD downloads](https://github.com/SantAnnaKS/Lsd/releases)**
 
-Most users will be interested in the installers (if available) of the more stable "Latest Release" version.
+Most users will be interested in the installers of the more stable "Latest Release" version.
 Users looking for the current development (unstable) version may try the "Pre-release" files.
 
 ## LSD installation
@@ -17,7 +17,7 @@ There are automatic installers for each supported operating system. The installe
 
 In case of problems with the installers, please check the detailed instructions in file [`Readme.txt`](https://github.com/SantAnnaKS/Lsd/blob/8.0-beta/Readme.txt) for manually installing LSD using the source files.
 
-To uninstall LSD, simply delete the LSD folder chosen during installation. To remove the additional software/packages installed by LSD, please use your computer standard uninstallation tools.
+To uninstall LSD, simply delete the LSD folder chosen during installation, and any icon left on the desktop/program menu. To remove the additional software/packages installed by LSD, please use your computer standard uninstallation tools.
 
 ### Windows (versions 7+, 64-bit only)
 

@@ -1,5 +1,7 @@
 # LABORATORY FOR SIMULATION DEVELOPMENT
 
+LSD is the platform used to develop the models in this repository. LSD is a C++ framework and IDE (integrated development environment) designed for the object-oriented coding, testing, and analysis of ABM (agent-based models). Some models here were not originally developed in LSD but were fully recoded using it. There is no guarantee these new versions match exactly the results of the original ones, due to small additions, fixes, and the intrinsic differences between programming approaches.
+
 ## LSD download
 
 For downloading LSD:

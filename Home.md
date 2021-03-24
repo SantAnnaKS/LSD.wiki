@@ -1,6 +1,6 @@
 # LABORATORY FOR SIMULATION DEVELOPMENT
 
-LSD is the platform used to develop the models in this repository. LSD is a C++ framework and IDE (integrated development environment) designed for the object-oriented coding, testing, and analysis of ABM (agent-based models). Some models here were not originally developed in LSD but were fully recoded using it. There is no guarantee these new versions match exactly the results of the original ones, due to small additions, fixes, and the intrinsic differences between programming approaches.
+LSD is the platform used to develop the models in this repository. LSD is a C++ framework and IDE (integrated development environment) designed for the object-oriented coding, testing, and analysis of ABM (agent-based models). Some models here were not originally developed in LSD but were fully recoded using it. There is no guarantee these new versions match exactly the results of the original ones, due to small additions, fixes, and the intrinsic differences between programming approaches. LSD 8 or higher is now required to run most models.
 
 ## LSD download
 
@@ -19,11 +19,11 @@ In case of problems with the installers, please check the detailed instructions 
 
 To uninstall LSD, simply delete the LSD folder chosen during installation. To remove the additional software/packages installed by LSD, please use your computer standard uninstallation tools.
 
-### Windows (versions 7+)
+### Windows (versions 7+, 64-bit only)
 
 Download the Windows installer executable (e.g. `LSD-installer-windows-8-0-stable-1.exe`). After the download, double-click on the installer file, and follow the instructions. The installer executable can be deleted after the installation.
 
-**IMPORTANT**: from version 8.0 and higher, LSD supports only Windows 64-bit. If you must run LSD in a Windows 32-bit computer, please use the 7.2 version which can be downloaded from the same site indicated below. If you are unsure of the version of Windows in your computer, please check in "Windows > Settings > System > About > System type".
+**IMPORTANT**: from version 8.0 and higher, LSD supports only Windows 64-bit, version 7 or higher. If you are unsure of the version of Windows in your computer, please check in "Windows > Settings > System > About > System type".
 
 ### macOS (versions 10.10+)
 
@@ -41,7 +41,7 @@ Download the installer script package (e.g. `LSD-installer-linux-8-0-stable-1.zi
 
 You may have to adjust the download directory according to your computer. When the LSD installer program opens, follow the instructions to install LSD and the required packages. The installer requires Tcl/Tk to be installed. This is the default in most distributions. The installer script will ask you to install Tcl/Tk if this is not the case. The installer package and script can be deleted after the installation.
 
-**IMPORTANT**: from version 8.0 and higher, LSD requires GNU gcc/g++ compiler version 6.4+ and Tcl/Tk 8.6+. If you must run LSD in a older Linux distribution, please use the 7.2 version which can be downloaded from the same site indicated above. If you are unsure of the versions installed in your computer, please type in terminal: 
+**IMPORTANT**: from version 8.0 and higher, LSD requires GNU gcc/g++ compiler version 6.4+ and Tcl/Tk 8.6+. If you are unsure of the versions installed in your computer, please type in terminal: 
 
     g++ --version
     echo 'puts $tcl_version; exit 0' | tclsh

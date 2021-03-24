@@ -53,7 +53,7 @@ Several Sant'Anna ABM models are available in a dedicated group inside the **Exa
 * Original K+S Model recode (JEDC 2010)
 * Finance-augmented K+S Model recode (JEDC 2015)
 * Finance-augmented K+S Model with variable number of firms
-* Dystopian (climate-augmented) K+S recode (EE 2018)
+* Dystopian (climate-augmented) K+S Model recode (EE 2018)
 * Labor- and finance-augmented K+S Model (JEDC 2017, ICC 2018, JEBO 2019)
 * Multi-country Model (simplified version) (JEDC 2019)
  
